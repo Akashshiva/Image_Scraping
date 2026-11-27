@@ -26,42 +26,8 @@ Python · Flask · Requests · Beautiful Soup · PyMongo · HTML/CSS
 └── static/             # Styling assets
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9 or later
-- A MongoDB deployment
-
-### Installation
-
-```bash
-git clone https://github.com/Akashshiva/Image_Scraping.git
-cd Image_Scraping
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Before running the app, configure a MongoDB connection string through an environment variable or local configuration file. Never commit database credentials.
-
-### Run Locally
-
-```bash
-python app.py
-```
-
-Visit the local Flask address, enter a search query, and the application will create the `images/` directory if it does not already exist.
-
 ## Operational Notes
 
 - Image search-result markup and hotlink protections change often, so the downloader may require maintenance.
 - Downloaded files can be large; clear the local `images/` directory as appropriate.
 - Image ownership remains with the original content owners.
-
-## License
-
-No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
